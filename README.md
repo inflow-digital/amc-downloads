@@ -2,6 +2,8 @@
 
 With [AMC (Agent MCP Commander)](https://inflow.com.tw/app/amc), you can ask a connected AI assistant to find and read documents in folders you choose. AMC Host runs on the computer where the files live.
 
+[Download the 30-second demo (MP4)](https://raw.githubusercontent.com/inflow-digital/amc-downloads/main/amc-read-only.mp4) — A captioned replay of an isolated test shows what happens before and after you grant read-only access to one folder.
+
 **[Start with the illustrated setup guide](https://inflow.com.tw/app/amc/install)** · [繁體中文](https://inflow.com.tw/app/amc/zh-tw/install) · [Support](https://inflow.com.tw/app/amc/support)
 
 For everyday use, get the installer from your AMC account. **GitHub Releases contains test builds.** There is no production double-click installer yet. You’ll need an email address and a terminal on a Windows, Mac or Linux computer.
